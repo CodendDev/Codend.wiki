@@ -1,4 +1,4 @@
-## Przed 28.08.2023 -> rozpoczęcie pracy
+## Przed 28.08.2023 - rozpoczęcie pracy
 
 * Założenie repozytorium
 * Research na temat clean architecture
