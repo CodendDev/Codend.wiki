@@ -12,7 +12,7 @@
 * Pierwsze migracje
 * Value objects template -> debata na temat value objectów i bussiness rules
 
-## 29.09.2023
+## 29.08.2023
 
 * Tworzenie properties do ProjectTask
 * Dodanie enuma dla priority oraz rozmyślanie nad statusem
@@ -20,13 +20,18 @@
 * Value objecty dla ProjectTask oraz ProjectTaskStatus + ich domain errory
 * Pierwszy kłopot z ef związany z strongly typed Id oraz wieloma definicjami relacji w konfiguracji
 
-## 30.09.2023
+## 30.08.2023
 
 * ProjectTask domain methods pisane
 * Rozmyślanie nad agregatem
 
-## 31.09.2023
+## 31.08.2023
 
 * Pisanie Project domain methods
 * Podjęcie decyzji na temat rozdzielnej domeny z persistence
 * Version i sprint domain methods
+
+## 01.08.2023
+
+* Dokończenie Pisania Project domain methods
+* Dodanie domain methods dla statusu.
