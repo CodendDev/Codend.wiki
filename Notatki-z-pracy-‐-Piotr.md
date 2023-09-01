@@ -19,3 +19,14 @@
 * Dodanie nowego enitiy dla statusu
 * Value objecty dla ProjectTask oraz ProjectTaskStatus + ich domain errory
 * Pierwszy kłopot z ef związany z strongly typed Id oraz wieloma definicjami relacji w konfiguracji
+
+## 30.09.2023
+
+* ProjectTask domain methods pisane
+* Rozmyślanie nad agregatem
+
+## 31.09.2023
+
+* Pisanie Project domain methods
+* Podjęcie decyzji na temat rozdzielnej domeny z persistence
+* Version i sprint domain methods
