@@ -31,7 +31,11 @@
 * Podjęcie decyzji na temat rozdzielnej domeny z persistence
 * Version i sprint domain methods
 
-## 01.08.2023
+## 01.09.2023
 
 * Dokończenie Pisania Project domain methods
 * Dodanie domain methods dla statusu.
+
+## 04.09.2023
+
+* Stworzenie string value objectów i czyszczenie metod domeny
