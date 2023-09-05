@@ -10,17 +10,16 @@
 ![image](https://github.com/CodendDev/Codend/assets/82521883/c5381164-27b1-452a-a49a-dd1ff6209f30)
 
 ## 5. Complete appsetting.Development:
+`"Fusionauth":{`
 
-`  "Fusionauth":{
+    `"ApiKey": "68hla_cbIEEmM3lNt8ZaWnyZScWj5zJMzEyRCZX80OTkDCi7m3KveK_Q",`
 
-    "ApiKey": "68hla_cbIEEmM3lNt8ZaWnyZScWj5zJMzEyRCZX80OTkDCi7m3KveK_Q",
+    `"ApiUrl": "http://localhost:9011",`
 
-    "ApiUrl": "http://localhost:9011",
+    `"Issuer": "https://codend.fusionauth.com",`
 
-    "Issuer": "https://codend.fusionauth.com",
+    `"ApplicationId": "9f500739-a770-408c-8980-b51d4f25844a",`
 
-    "ApplicationId": "9f500739-a770-408c-8980-b51d4f25844a",
+    `"TenantId": "0674e858-25f9-4442-5c76-ddb58dd3c616"`
 
-    "TenantId": "0674e858-25f9-4442-5c76-ddb58dd3c616"
-
-  },`
+ `}`
