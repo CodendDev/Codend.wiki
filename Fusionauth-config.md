@@ -11,7 +11,7 @@
 
 ## 5. Complete appsetting.Development:
 
-"Fusionauth":{
+```"Fusionauth":{
 
     "ApiKey": "68hla_cbIEEmM3lNt8ZaWnyZScWj5zJMzEyRCZX80OTkDCi7m3KveK_Q",
 
@@ -23,4 +23,4 @@
 
     "TenantId": "0674e858-25f9-4442-5c76-ddb58dd3c616"
 
-  },
+  },```
