@@ -23,7 +23,7 @@
     "ApiUrl": "http://localhost:9011",
     "Issuer": "https://codend.fusionauth.com",
     "ApplicationId": "9f500739-a770-408c-8980-b51d4f25844a",
-    "SigningKey": "67b14e3d-671f-f8ba-3f63-281391fc1de6",
+    "SigningKey": "C+SsXsKDPVDdR0TQkIfxOzSP5NxnwXN0VasCaqyCJOU=",
     "TenantId": "0674e858-25f9-4442-5c76-ddb58dd3c616"
   },
 ```
