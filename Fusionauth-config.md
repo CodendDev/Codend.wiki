@@ -9,8 +9,7 @@
 ## 4. Change jwt key settings to default key
 ![image](https://github.com/CodendDev/Codend/assets/82521883/e9032164-120a-4428-8fe7-4e5980517ef7)
 
-
-![image](https://github.com/CodendDev/Codend/assets/82521883/ae84277c-202d-4879-bd69-3f053527cebb)
+### Here when you clikc blue magnifier you will see this window with secret, where secret is your signing key.
 
 
 ## 5. Change the issuer in tenant
