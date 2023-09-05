@@ -5,3 +5,8 @@
 * IStringValueObject, konfiguracja StringValueObjectow w entity framework
 * Konfiguracja UserId jako kolumna, usuniecie tabeli userow
 * Project commandy crud
+
+## 05.09.2023
+
+* Dodawanie domyślnych ProjectTaskStatusów podczas tworzenia projektu
+* Interfejs kreatora ProjectTasków. IProjectTaskCreator wykorzystuje ProjectTaskProperties do tworzenia obiektów z klas dziedziczących z abstrakcyjnego ProjectTask. Używane do prostego tworzenia CreateProjectTaskCommandHandler dla klas dziedziczących z ProjectTask.
