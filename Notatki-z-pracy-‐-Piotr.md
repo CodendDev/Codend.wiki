@@ -39,3 +39,7 @@
 ## 04.09.2023
 
 * Stworzenie string value objectów i czyszczenie metod domeny
+
+## 05.09.2023
+
+* Stawianie docker-compose z fusionauth i konfiguracja w projekcie
