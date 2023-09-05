@@ -6,10 +6,17 @@
 ## 3. Create application (client) with reqiure registration
 ![image](https://github.com/CodendDev/Codend/assets/82521883/4b2a28c2-ffb8-4603-8e7e-11d802e5263e)
 
-## 4. Change the issuer in tenant
+## 4. Change jwt key settings to default key
+![image](https://github.com/CodendDev/Codend/assets/82521883/e9032164-120a-4428-8fe7-4e5980517ef7)
+
+
+![image](https://github.com/CodendDev/Codend/assets/82521883/ae84277c-202d-4879-bd69-3f053527cebb)
+
+
+## 5. Change the issuer in tenant
 ![image](https://github.com/CodendDev/Codend/assets/82521883/c5381164-27b1-452a-a49a-dd1ff6209f30)
 
-## 5. Complete appsetting.Development:
+## 6. Complete appsetting.Development:
 
 ``` 
 "Fusionauth":{
@@ -17,6 +24,7 @@
     "ApiUrl": "http://localhost:9011",
     "Issuer": "https://codend.fusionauth.com",
     "ApplicationId": "9f500739-a770-408c-8980-b51d4f25844a",
+    "SigningKey": "67b14e3d-671f-f8ba-3f63-281391fc1de6",
     "TenantId": "0674e858-25f9-4442-5c76-ddb58dd3c616"
-  }, 
+  },
 ```
