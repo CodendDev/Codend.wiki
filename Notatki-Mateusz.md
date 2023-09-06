@@ -11,3 +11,9 @@
 * Dodawanie domyślnych ProjectTaskStatusów podczas tworzenia projektu
 * Commandy do ProjectTask crud
 * Interfejs kreatora ProjectTasków. IProjectTaskCreator wykorzystuje ProjectTaskProperties do tworzenia obiektów z klas dziedziczących z abstrakcyjnego ProjectTask. Używane do prostego tworzenia CreateProjectTaskCommandHandler dla klas dziedziczących z ProjectTask.
+
+## 06.09.2023
+* Refactor ProjectController, status codes
+* Poprawienie commanda do tworzenia ProjectTask
+* Query GetProjectTaskById
+* Jak zrobic update task command
