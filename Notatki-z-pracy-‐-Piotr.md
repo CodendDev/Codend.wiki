@@ -43,3 +43,7 @@
 ## 05.09.2023
 
 * Stawianie docker-compose z fusionauth i konfiguracja w projekcie
+
+## 06.09.2023
+
+* Zaimplementowanie autentykacji z fusionauth - komendy, kontroler, serwis oraz context accessor.
