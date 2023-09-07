@@ -17,3 +17,6 @@
 * Poprawienie commanda do tworzenia ProjectTask
 * Query GetProjectTaskById
 * Jak zrobic update task command
+
+## 07.09.2023
+* Docker compose do uruchomienia aplikacji lokalnie bez tworzenia konfiguracji
