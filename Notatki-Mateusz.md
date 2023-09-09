@@ -20,3 +20,9 @@
 
 ## 07.09.2023
 * Docker compose do uruchomienia aplikacji lokalnie bez tworzenia konfiguracji
+
+## 08.09.2023
+* Docker comopse z frontendem
+
+## 09.09.2023
+* UpdateProjectTaskCommand, IProjectTaskUpdater, UpdateProjectTaskProperties. Aktualizowanie tasków w taki sam sposób co tworzenie. Problem z updatowaniem nullowalnych właściwości. ShouldUpdate<T> do aktualizowania właściwości.
