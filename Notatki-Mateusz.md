@@ -26,3 +26,7 @@
 
 ## 09.09.2023
 * UpdateProjectTaskCommand, IProjectTaskUpdater, UpdateProjectTaskProperties. Aktualizowanie tasków w taki sam sposób co tworzenie. Problem z updatowaniem nullowalnych właściwości. ShouldUpdate<T> do aktualizowania właściwości.
+
+## 10.09.2023
+* Interfejsy jako kontrakty do komunikacji miedzy kontrolerami a commandami
+* Refaktoryzacja do AbstractProjectTask
