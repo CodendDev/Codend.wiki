@@ -30,3 +30,7 @@
 ## 10.09.2023
 * Interfejsy jako kontrakty do komunikacji miedzy kontrolerami a commandami
 * Refaktoryzacja do AbstractProjectTask
+
+## 11.09.2023
+* Uproszczenie commandow i handlerow do updatowania taskow - wyrzucenie IProjectTaskUpdater, aktualizowanie taskow z hanlderow przy pomocy domain methods.
+* Refactor create task method w domain, uproszczenie createProperties w tasku
