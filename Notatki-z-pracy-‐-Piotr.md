@@ -47,3 +47,17 @@
 ## 06.09.2023
 
 * Zaimplementowanie autentykacji z fusionauth - komendy, kontroler, serwis oraz context accessor.
+
+## 11.09.2023
+
+* Research na temat autokonfiguracji fusionauth
+* Implementacja kickstart dla fusionauth
+* Poprawa implementacji IdentityProvidera (ContextAccessor)
+
+## 12.09.2023
+
+* Rozpoczęcie prac nad walidacją - dodanie custom exception handlera
+* Stworzenie klasy api error nadpisującej IError z FluentResults
+* Napisanie ValidationPipeline, który automatycznie wywołuje walidatory dla command i query
+* Implementacja pierwszego walidatora, dla ProjectCreateCommand.
+* Ujednolicenie ApiErrorResponse.
