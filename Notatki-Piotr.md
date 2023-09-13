@@ -61,3 +61,10 @@
 * Napisanie ValidationPipeline, który automatycznie wywołuje walidatory dla command i query
 * Implementacja pierwszego walidatora, dla ProjectCreateCommand.
 * Ujednolicenie ApiErrorResponse.
+
+## 13.09.2023
+
+* Stworzenie entity projectMember, jej konfiguracji, repozytorium i migracji
+* Dodanie nowego projectMember z ownerem w trakcie tworzenia projektu
+* Utworzenie walidatorów dla UpdateProject i DeleteProject
+* Nowe NotFoundValidationException i poprawa ValidationBehavior
