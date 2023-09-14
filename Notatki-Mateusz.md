@@ -34,3 +34,10 @@
 ## 11.09.2023
 * Uproszczenie commandow i handlerow do updatowania taskow - wyrzucenie IProjectTaskUpdater, aktualizowanie taskow z hanlderow przy pomocy domain methods.
 * Refactor create task method w domain, uproszczenie createProperties w tasku
+
+## 13.09.2023
+* User stories add i delete
+
+## 12.09.2023
+* Zwracanie typu taska w TaskResponse. Typ tasku to nazwa klasy.
+* User story update
