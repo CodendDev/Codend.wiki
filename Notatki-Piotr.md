@@ -68,3 +68,8 @@
 * Dodanie nowego projectMember z ownerem w trakcie tworzenia projektu
 * Utworzenie walidatorów dla UpdateProject i DeleteProject
 * Nowe NotFoundValidationException i poprawa ValidationBehavior
+
+## 14.09.2023
+
+* Stworzenie walidatorów dla CreateProjectTask, DeleteProjectTask, UpdateProjectTask.
+* Przerzucenie odpowiedzialności sprawdzania istnienia obiektów do handlerów.
