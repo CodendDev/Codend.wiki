@@ -41,3 +41,4 @@
 ## 12.09.2023
 * Zwracanie typu taska w TaskResponse. Typ tasku to nazwa klasy.
 * User story update
+* ProjectTaskCommandHandler HandleUpdate agregowanie Result za pomocą extension method
