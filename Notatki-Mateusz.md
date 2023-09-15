@@ -47,3 +47,4 @@
 * Epic domain model
 * Epic create update delete command
 * Story update z epicId
+* Wywalenie shitu z UpdateTaskRequestow jeden ShouldUpdate, abstrakcyjny EntityId. Jak zmapować CreateTask requesty do commandow?????
