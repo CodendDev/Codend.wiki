@@ -38,7 +38,12 @@
 ## 13.09.2023
 * User stories add i delete
 
-## 12.09.2023
+## 14.09.2023
 * Zwracanie typu taska w TaskResponse. Typ tasku to nazwa klasy.
 * User story update
 * ProjectTaskCommandHandler HandleUpdate agregowanie Result za pomocą extension method
+
+## 15.09.2023
+* Epic domain model
+* Epic create update delete command
+* Story update z epicId
