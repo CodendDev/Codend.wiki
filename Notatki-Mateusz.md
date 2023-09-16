@@ -48,3 +48,8 @@
 * Epic create update delete command
 * Story update z epicId
 * Wywalenie shitu z UpdateTaskRequestow jeden ShouldUpdate, abstrakcyjny EntityId. Jak zmapować CreateTask requesty do commandow?????
+* Metody ShouldUpdateBinder do latwiejszego tworzenia commanda, zamiana nulla w dont update, konwersja wrapped types
+
+## 16.09.2023
+* Przeniesienie CreateTask requestow do kontraktow
+* Metody konwertujace guida do EntityId<T>
