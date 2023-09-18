@@ -56,3 +56,5 @@
 
 ## 18.09.2023
 * Story validatory
+* Dodawanie i usuwanie ProjectMembera
+* Refactor ApiErrorow, generyczne StrinValueObject errory
