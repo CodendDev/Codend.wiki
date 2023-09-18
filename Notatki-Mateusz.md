@@ -53,3 +53,6 @@
 ## 16.09.2023
 * Przeniesienie CreateTask requestow do kontraktow
 * Metody konwertujace guida do EntityId<T>
+
+## 18.09.2023
+* Story validatory
