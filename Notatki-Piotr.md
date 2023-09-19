@@ -73,3 +73,13 @@
 
 * Stworzenie walidatorów dla CreateProjectTask, DeleteProjectTask, UpdateProjectTask.
 * Przerzucenie odpowiedzialności sprawdzania istnienia obiektów do handlerów.
+
+## 15.09.2023
+
+* Przerobienie endpointów, żeby posiadały tagi [FromRoute] [FromBody], poprawa requestów itd.
+
+## 18.09.2023
+
+* Dalsze przerabianie endpointów, tym razem dodanie {projectId:guid} do route w zależynch od projektu entity.
+* Przerobienie requestów, żeby nie posiadały projectId.
+* Rozpoczęcie praz nad autoryzacją - przeglądanie rozwiązań - implementacja z użyciem authorization handlera, jednak po przemyśleniu to nie najlepsze roziwązanie.
