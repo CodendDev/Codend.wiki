@@ -80,6 +80,10 @@
 
 ## 18.09.2023
 
+* Refactor błędów autentykacji, przerobienie validation pipeline dodanie validatorów do login i register
+
+## 19.09.2023
+
 * Dalsze przerabianie endpointów, tym razem dodanie {projectId:guid} do route w zależynch od projektu entity.
 * Przerobienie requestów, żeby nie posiadały projectId.
 * Rozpoczęcie praz nad autoryzacją - przeglądanie rozwiązań - implementacja z użyciem authorization handlera, jednak po przemyśleniu to nie najlepsze roziwązanie.
