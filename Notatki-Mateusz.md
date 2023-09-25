@@ -58,3 +58,7 @@
 * Story validatory
 * Dodawanie i usuwanie ProjectMembera
 * Refactor ApiErrorow, generyczne StrinValueObject errory
+
+## 25.09.2023
+* Wyczyszczenie warningow :)
+* TaskStatus curd
