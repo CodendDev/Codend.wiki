@@ -86,4 +86,12 @@
 
 * Dalsze przerabianie endpointów, tym razem dodanie {projectId:guid} do route w zależynch od projektu entity.
 * Przerobienie requestów, żeby nie posiadały projectId.
-* Rozpoczęcie praz nad autoryzacją - przeglądanie rozwiązań - implementacja z użyciem authorization handlera, jednak po przemyśleniu to nie najlepsze roziwązanie.
+* Rozpoczęcie praz nad autoryzacją - przeglądanie rozwiązań - implementacja z użyciem authorization handlera, jednak po przemyśleniu to nie najlepsze rozwiązanie.
+
+## 25.09.2023
+
+* Utworzenie pierwszego query (get projects) z paginacją, sortowaniem i text searchem.
+
+## 26.09.2023
+
+* Dalsze dodawanie zadanek związanych z querry i obmyślanie potrzebnych elementów na backendzie
