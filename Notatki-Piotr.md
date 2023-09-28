@@ -95,3 +95,12 @@
 ## 26.09.2023
 
 * Dalsze dodawanie zadanek związanych z querry i obmyślanie potrzebnych elementów na backendzie
+
+## 27.09.2023
+
+* Utworzenie GetProjectTaskStatues query.
+* Utworzenie GetMembers query.
+
+## 28.09.2023
+
+* Poprawiania PR do zadanka z 27.09.2023.
