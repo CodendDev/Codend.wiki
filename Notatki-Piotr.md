@@ -104,3 +104,18 @@
 ## 28.09.2023
 
 * Poprawiania PR do zadanka z 27.09.2023.
+
+## 29.09.2023
+
+* Dodawanie statusu do epic i story. 
+* Utworzenie domyślnego statusu w projekcie.
+
+## 02.10.2023
+
+* Poprawanie błędów związanych ze statusem.
+* Ujednolicenie requestów, komend i query aby zawierały Typowane id zamiast guidów.
+
+## 03.10.2023
+
+* Poprawa błędów ujednolicania typów.
+* Dodanie getByIdQuery dla epic i story.
