@@ -119,3 +119,12 @@
 
 * Poprawa błędów ujednolicania typów.
 * Dodanie getByIdQuery dla epic i story.
+
+## 04.10.2023
+
+* Poprawa response typów w login i register.
+* Dodanie storyId to base/bugifxTaskResponseType oraz id do boardProjectTaskResponse.
+
+## 05.10.2023
+
+* Napisanie testów dla commandHandlerów Epiców.
