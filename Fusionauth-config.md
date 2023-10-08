@@ -20,15 +20,15 @@ Here when you click green magnifier you will see this window with secret, where 
 
 ``` 
 "ConnectionStrings":{
-    "PostgresDatabase": "Host=localhost; Database=CodendBackend; Username=postgres; Password=password;",
-    "SqlServerDatabase": null
+  "PostgresDatabase": "Host=localhost; Database=CodendBackend; Username=postgres; Password=password;",
+  "SqlServerDatabase": null
 },
 "Fusionauth":{
-    "ApiKey": "68hla_cbIEEmM3lNt8ZaWnyZScWj5zJMzEyRCZX80OTkDCi7m3KveK_Q",
-    "ApiUrl": "http://localhost:9011",
-    "Issuer": "https://codend.fusionauth.com",
-    "ApplicationId": "2aa24266-464f-4bbc-8464-ce46c0012012",
-    "SigningKey": "C+SsXsKDPVDdR0TQkIfxOzSP5NxnwXN0VasCaqyCJOU=",
-    "TenantId": "d7d09513-a3f5-401c-9685-34ab6c552453"
+  "ApiKey": "68hla_cbIEEmM3lNt8ZaWnyZScWj5zJMzEyRCZX80OTkDCi7m3KveK_Q",
+  "ApiUrl": "http://localhost:9011",
+  "Issuer": "https://codend.fusionauth.com",
+  "ApplicationId": "2aa24266-464f-4bbc-8464-ce46c0012012",
+  "SigningKey": "C+SsXsKDPVDdR0TQkIfxOzSP5NxnwXN0VasCaqyCJOU=",
+  "TenantId": "d7d09513-a3f5-401c-9685-34ab6c552453"
 },
 ```
