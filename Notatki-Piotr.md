@@ -128,3 +128,8 @@
 ## 05.10.2023
 
 * Napisanie testów dla commandHandlerów Epiców.
+
+## 08.10.2023
+
+* Utworzenie resolvera, upraszczającego zwracanie result'ów w kontrolerach
+* Przepisanie metod w kontrolerach używając resolvera
