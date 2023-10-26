@@ -133,3 +133,7 @@
 
 * Utworzenie resolvera, upraszczającego zwracanie result'ów w kontrolerach
 * Przepisanie metod w kontrolerach używając resolvera
+
+## 26.10.2023
+
+* Rozwiązywanie problemów i dalsza implementacja uproszczonego systemu Lexorank.
