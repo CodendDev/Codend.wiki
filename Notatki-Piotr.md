@@ -134,6 +134,15 @@
 * Utworzenie resolvera, upraszczającego zwracanie result'ów w kontrolerach
 * Przepisanie metod w kontrolerach używając resolvera
 
+## 24-25.10.2023
+
+* Research i implementacja lexorank.
+
 ## 26.10.2023
 
 * Rozwiązywanie problemów i dalsza implementacja uproszczonego systemu Lexorank.
+* Query dla GetProjectBacklog
+
+## 27.10.2023
+
+* Dodanie możliwości zmiany IsFavourite. (Endpoint + Command)
