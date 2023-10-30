@@ -16,7 +16,11 @@ Here when you click green magnifier you will see this window with secret, where 
 ## 5. Change the issuer in tenant
 ![image](https://github.com/CodendDev/Codend/assets/82521883/c5381164-27b1-452a-a49a-dd1ff6209f30)
 
-## 6. Complete appsetting.Development:
+## 6. Add imageUrl to JWT token with lambda (customizations => lambdas => add)
+![image](https://github.com/CodendDev/Codend/assets/82521883/80c59e16-4dc7-405d-8040-7783f936b783)
+
+
+## 7. Complete appsetting.Development:
 
 ``` 
 "ConnectionStrings":{
