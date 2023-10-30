@@ -19,8 +19,11 @@ Here when you click green magnifier you will see this window with secret, where 
 ## 6. Add imageUrl to JWT token with lambda (customizations => lambdas => add)
 ![image](https://github.com/CodendDev/Codend/assets/82521883/80c59e16-4dc7-405d-8040-7783f936b783)
 
+## 7. Activate lambda in codend-backend application
+![image](https://github.com/CodendDev/Codend/assets/82521883/620c5027-7547-4ef4-b2c9-49ab3c33d60f)
 
-## 7. Complete appsetting.Development:
+
+## 8. Complete appsetting.Development:
 
 ``` 
 "ConnectionStrings":{
