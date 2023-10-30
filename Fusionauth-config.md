@@ -16,11 +16,12 @@ Here when you click green magnifier you will see this window with secret, where 
 ## 5. Change the issuer in tenant
 ![image](https://github.com/CodendDev/Codend/assets/82521883/c5381164-27b1-452a-a49a-dd1ff6209f30)
 
-## 6. Add imageUrl to JWT token with lambda (customizations => lambdas => add)
-![image](https://github.com/CodendDev/Codend/assets/82521883/80c59e16-4dc7-405d-8040-7783f936b783)
-
-## 7. Activate lambda in codend-backend application (id may be empty)
+## 6. Add imageUrl to JWT token with lambda (customizations => lambdas => add) (Id may be empty)
 ![image](https://github.com/CodendDev/Codend/assets/82521883/a871957a-76b3-45a9-b587-0ec95886d9e5)
+
+## 7. Activate lambda in codend-backend application
+![image](https://github.com/CodendDev/Codend/assets/82521883/55f233cd-720e-4a8f-9d8c-462074c39109)
+
 
 
 ## 8. Complete appsetting.Development:
