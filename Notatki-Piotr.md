@@ -146,3 +146,7 @@
 ## 27.10.2023
 
 * Dodanie możliwości zmiany IsFavourite. (Endpoint + Command)
+
+## 06.11.2023
+
+* Dodanie taskType do BoardTaskResponse
