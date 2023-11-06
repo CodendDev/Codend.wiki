@@ -62,3 +62,6 @@
 ## 25.09.2023
 * Wyczyszczenie warningow :)
 * TaskStatus curd
+
+## 06.11.2023
+* słabe zaplnaowanie klas sprawiło że mamy milion zapytań sql 💀💀💀 Silnie typowane entity id powodują problemy z konwersją typów w enttity framework 💀
